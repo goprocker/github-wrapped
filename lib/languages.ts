@@ -1,0 +1,37 @@
+const COLORS: Record<string, string> = {
+  TypeScript: "#3178c6",
+  JavaScript: "#f1e05a",
+  Python: "#3572A5",
+  Rust: "#dea584",
+  Go: "#00ADD8",
+  Java: "#b07219",
+  Kotlin: "#A97BFF",
+  Swift: "#F05138",
+  Ruby: "#701516",
+  PHP: "#4F5D95",
+  C: "#555555",
+  "C++": "#f34b7d",
+  "C#": "#178600",
+  HTML: "#e34c26",
+  CSS: "#563d7c",
+  SCSS: "#c6538c",
+  Shell: "#89e051",
+  Dart: "#00B4AB",
+  Vue: "#41b883",
+  Svelte: "#ff3e00",
+  Elixir: "#6e4a7e",
+  Haskell: "#5e5086",
+  Scala: "#c22d40",
+  Lua: "#000080",
+  Zig: "#ec915c",
+  Nix: "#7e7eff",
+  Jupyter: "#DA5B0B",
+  MDX: "#fcb32c",
+  Markdown: "#083fa1",
+  Astro: "#ff5a03",
+  Solidity: "#AA6746",
+};
+
+export function languageColor(name: string): string {
+  return COLORS[name] ?? "#8b949e";
+}

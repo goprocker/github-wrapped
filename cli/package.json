@@ -1,0 +1,12 @@
+{
+  "name": "gh-wrapped",
+  "version": "1.0.0",
+  "description": "Upload aggregate local AI coding stats to GitHub Wrapped.",
+  "type": "module",
+  "bin": {
+    "gh-wrapped": "./bin.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
